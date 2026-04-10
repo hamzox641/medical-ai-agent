@@ -1,0 +1,162 @@
+DISEASE: Cardiomegaly
+
+DEFINITION:
+Cardiomegaly refers to an enlarged heart, visible on chest radiography as an increase in the cardiothoracic ratio (CTR) beyond normal limits. The normal CTR is typically less than 0.5 (50%) on posteroanterior chest radiographs. Cardiomegaly can result from various cardiac conditions including heart failure, valvular disease, cardiomyopathy, pericardial effusion, or congenital heart disease. It is an important radiographic finding that often indicates underlying cardiac pathology requiring further evaluation.
+
+CLINICAL PRESENTATION:
+Patients with cardiomegaly may present with:
+- Dyspnea on exertion or at rest
+- Orthopnea (difficulty breathing when lying flat)
+- Paroxysmal nocturnal dyspnea
+- Fatigue and exercise intolerance
+- Peripheral edema (ankles, legs)
+- Chest pain or discomfort
+- Palpitations or irregular heartbeat
+- Syncope or near-syncope
+- Cough (may be productive with pink, frothy sputum in heart failure)
+- Ascites in advanced cases
+- Jugular venous distension
+- Hepatomegaly
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for cardiomegaly:
+- Cardiothoracic ratio (CTR) >0.5 on posteroanterior chest X-ray
+- CTR >0.6 on anteroposterior views (less reliable)
+- Specific chamber enlargement patterns:
+  - Left atrial enlargement: Double density sign, splaying of carina
+  - Left ventricular enlargement: Apex displaced downward and to the left
+  - Right atrial enlargement: Prominent right heart border
+  - Right ventricular enlargement: Increased retrosternal space on lateral view
+- Echocardiography confirms chamber dimensions and function
+- CT or MRI provides detailed cardiac anatomy
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Increased cardiothoracic ratio (>50%)
+- Specific chamber enlargement patterns
+- Associated findings:
+  - Pulmonary venous congestion (upper lobe diversion)
+  - Interstitial edema (Kerley B lines)
+  - Alveolar edema in severe cases
+  - Pleural effusions (often bilateral)
+  - Pericardial effusion may cause globular heart shape
+- Lateral view shows increased retrosternal space (right ventricular enlargement)
+
+CT scan findings:
+- More accurate assessment of cardiac size and chamber dimensions
+- Can identify pericardial effusion
+- Shows associated pulmonary findings (edema, effusions)
+- Contrast-enhanced CT can assess cardiac function
+- May reveal underlying causes (coronary artery disease, masses)
+
+Echocardiography:
+- Gold standard for assessing cardiac size and function
+- Measures chamber dimensions and wall thickness
+- Assesses ejection fraction and wall motion
+- Identifies valvular abnormalities
+- Detects pericardial effusion
+
+RISK STRATIFICATION:
+Low risk:
+- Mild cardiomegaly (CTR 0.5-0.55) in asymptomatic patient
+- No associated pulmonary congestion
+- Normal exercise tolerance
+- No signs of heart failure
+- Normal oxygen saturation
+- Stable chronic condition
+
+Moderate risk:
+- Moderate cardiomegaly (CTR 0.55-0.65) with mild symptoms
+- Associated with mild pulmonary congestion
+- Reduced exercise tolerance
+- Signs of early heart failure
+- Underlying valvular disease or hypertension
+- Requires medical management
+
+High risk:
+- Severe cardiomegaly (CTR >0.65)
+- Associated with acute pulmonary edema
+- Signs of acute heart failure
+- Severe dyspnea or respiratory distress
+- Hemodynamic instability
+- New-onset cardiomegaly
+- Associated with arrhythmias or syncope
+- Pericardial effusion with tamponade
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may cause or mimic cardiomegaly:
+- Pericardial effusion: Globular heart shape, may be acute or chronic
+- Cardiomyopathy: Dilated, hypertrophic, or restrictive types
+- Valvular heart disease: Aortic stenosis, mitral regurgitation
+- Congenital heart disease: Various forms
+- Hypertension: Long-standing hypertension leading to left ventricular hypertrophy
+- Coronary artery disease: Post-myocardial infarction remodeling
+- High-output states: Anemia, hyperthyroidism
+- Technical factors: AP projection, poor inspiration, rotation
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Assess for acute heart failure and treat accordingly
+- Oxygen therapy if hypoxemia present
+- Diuretics for fluid overload
+- Afterload reduction (ACE inhibitors, ARBs)
+- Beta-blockers if appropriate (not in acute decompensation)
+- Treat underlying arrhythmias
+- Pericardiocentesis if tamponade present
+- Urgent cardiology consultation
+
+Long-term treatment:
+- Medical management of heart failure (guideline-directed medical therapy)
+- Treatment of underlying conditions (hypertension, valvular disease)
+- Lifestyle modifications (diet, exercise, smoking cessation)
+- Regular monitoring with echocardiography
+- Cardiac rehabilitation
+- Consideration of device therapy (ICD, CRT) if indicated
+- Surgical intervention for valvular disease if appropriate
+
+Emergency interventions:
+- Urgent cardiology consultation for acute decompensation
+- Mechanical ventilation if respiratory failure
+- Inotropic support if cardiogenic shock
+- Pericardiocentesis for cardiac tamponade
+- Urgent surgical intervention if indicated (valve replacement, coronary bypass)
+- Arrhythmia management (cardioversion, medications)
+
+FOLLOW-UP RECOMMENDATIONS:
+- Repeat chest X-ray to assess response to treatment
+- Echocardiography at 3-6 months after initial diagnosis
+- Regular monitoring of symptoms and functional status
+- Serial echocardiography for progressive conditions
+- Monitor for complications (arrhythmias, thromboembolism)
+- Annual cardiac imaging for stable chronic conditions
+- More frequent follow-up if unstable or high-risk features
+
+COMPLICATIONS:
+Potential complications of cardiomegaly:
+- Heart failure (systolic or diastolic)
+- Arrhythmias (atrial fibrillation, ventricular arrhythmias)
+- Thromboembolism (stroke, pulmonary embolism)
+- Sudden cardiac death (especially in cardiomyopathy)
+- Progressive cardiac dysfunction
+- Valvular complications
+- Pericardial complications
+- End-organ damage from chronic heart failure
+
+PROGNOSIS:
+- Prognosis depends on underlying cause and severity
+- Early detection and treatment improve outcomes
+- Cardiomyopathy has variable prognosis depending on type
+- Valvular disease often requires surgical intervention
+- Pericardial effusion prognosis depends on underlying cause
+- Chronic heart failure requires lifelong management
+- Some forms of cardiomegaly are reversible with treatment
+- Regular monitoring essential for optimal outcomes
+
+REFERENCES:
+- American Heart Association (AHA) guidelines on heart failure
+- American College of Cardiology (ACC) guidelines on cardiac imaging
+- European Society of Cardiology (ESC) recommendations
+- National Institutes of Health (NIH) guidelines on cardiovascular disease
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) cardiovascular disease prevention guidelines
+

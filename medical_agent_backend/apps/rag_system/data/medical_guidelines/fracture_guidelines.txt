@@ -1,0 +1,150 @@
+DISEASE: Rib Fracture
+
+DEFINITION:
+Rib fractures are breaks in one or more ribs, typically resulting from trauma (blunt or penetrating injury). Rib fractures are common injuries, particularly in trauma patients, and can range from simple, isolated fractures to complex, multiple fractures with associated injuries. The presence of rib fractures on chest radiography often indicates significant trauma and may be associated with underlying lung injury (pneumothorax, hemothorax, pulmonary contusion). Multiple rib fractures, especially in the elderly, can lead to significant morbidity including pain, respiratory compromise, and complications such as pneumonia or respiratory failure.
+
+CLINICAL PRESENTATION:
+Patients with rib fractures typically present with:
+- Chest pain (localized, worse with breathing or movement)
+- Tenderness over fracture site
+- Pain with deep inspiration
+- Splinting (shallow breathing to avoid pain)
+- Ecchymosis or bruising
+- Crepitus (if displaced)
+- Signs of associated injuries:
+  - Pneumothorax (dyspnea, decreased breath sounds)
+  - Hemothorax (signs of blood loss)
+  - Pulmonary contusion (dyspnea, hypoxemia)
+- History of trauma
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for rib fractures:
+- Visible fracture line (may be subtle)
+- Displacement or angulation
+- May see multiple fractures
+- Associated findings:
+  - Pneumothorax
+  - Hemothorax
+  - Pulmonary contusion
+  - Other fractures
+- CT scan more sensitive than chest X-ray
+- Rib series may be needed
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Fracture line (may be difficult to see)
+- Displacement
+- Associated findings:
+  - Pneumothorax
+  - Hemothorax
+  - Pulmonary contusion
+  - Other injuries
+- May miss some fractures
+
+CT scan findings:
+- More sensitive for detecting fractures
+- Shows detailed fracture pattern
+- Better visualization of associated injuries
+- 3D reconstruction helpful
+- Essential for complex trauma
+
+RISK STRATIFICATION:
+Low risk:
+- Single, non-displaced fracture
+- No associated injuries
+- Mild symptoms
+- Young, healthy patient
+- Outpatient management possible
+- Good pain control
+
+Moderate risk:
+- Multiple fractures (2-4 ribs)
+- Some displacement
+- Moderate pain
+- May need hospitalization
+- Risk of complications
+- Requires monitoring
+
+High risk:
+- Multiple fractures (>4 ribs)
+- Flail chest (3+ adjacent ribs fractured in 2+ places)
+- Associated injuries (pneumothorax, hemothorax)
+- Elderly patient
+- Signs of respiratory compromise
+- Requires hospitalization
+- High risk of complications
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic rib fractures:
+- Costochondritis
+- Muscle strain
+- Pleurisy
+- Other causes of chest pain
+- Pathological fractures (underlying bone disease)
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Assess for associated injuries
+- Pain management (essential):
+  - Analgesics (NSAIDs, opioids)
+  - Regional anesthesia (intercostal blocks, epidural)
+  - Multimodal approach
+- Oxygen therapy if hypoxemia
+- Incentive spirometry (prevent atelectasis)
+- Treatment of associated injuries:
+  - Chest tube if pneumothorax/hemothorax
+  - Supportive care
+
+Long-term treatment:
+- Continued pain management
+- Pulmonary hygiene
+- Physical therapy
+- Regular monitoring
+- Treatment of complications
+- Follow-up imaging if needed
+
+Emergency interventions:
+- Treatment of associated emergencies:
+  - Tension pneumothorax
+  - Massive hemothorax
+  - Respiratory failure
+- Surgical fixation if flail chest or severe
+- ICU admission if severe
+
+FOLLOW-UP RECOMMENDATIONS:
+- Regular pain assessment
+- Monitor for complications
+- Follow-up imaging if indicated
+- Assess healing
+- Regular clinical follow-up
+- More frequent if high-risk
+
+COMPLICATIONS:
+Potential complications of rib fractures:
+- Pneumothorax
+- Hemothorax
+- Pulmonary contusion
+- Atelectasis
+- Pneumonia
+- Respiratory failure
+- Chronic pain
+- Delayed union or non-union
+- Flail chest
+
+PROGNOSIS:
+- Most fractures heal with conservative management
+- Good prognosis for simple fractures
+- Worse prognosis with multiple fractures or complications
+- Early pain management improves outcomes
+- Most patients recover fully
+- Some may have chronic pain
+- Elderly patients have worse outcomes
+
+REFERENCES:
+- American Association for the Surgery of Trauma (AAST) guidelines
+- Eastern Association for the Surgery of Trauma (EAST) guidelines
+- American College of Surgeons guidelines
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) trauma guidelines
+

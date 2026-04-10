@@ -1,0 +1,142 @@
+DISEASE: Support Devices (Medical Devices on Chest Imaging)
+
+DEFINITION:
+Support devices refer to various medical devices visible on chest radiography that are used for patient care, monitoring, or treatment. These include endotracheal tubes, central venous catheters, chest tubes, nasogastric tubes, pacemakers, implantable cardioverter-defibrillators (ICDs), and other devices. Proper positioning and function of these devices are critical for patient safety and effective treatment. Radiographic evaluation is essential to confirm correct placement and identify complications such as malposition, migration, or device-related injuries.
+
+CLINICAL PRESENTATION:
+Patients with support devices may present with:
+- Variable symptoms depending on device and indication
+- Signs of proper function or malfunction
+- Complications related to device:
+  - Malposition (dysfunction)
+  - Migration (change in position)
+  - Infection (fever, signs of sepsis)
+  - Injury (pneumothorax, bleeding)
+- Asymptomatic if device functioning properly
+- Symptoms of underlying condition requiring device
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for support devices:
+- Visible device on imaging
+- Proper positioning:
+  - Endotracheal tube: 3-5 cm above carina
+  - Central line: Tip in SVC/right atrium junction
+  - Chest tube: In pleural space, no kinks
+  - NG tube: In stomach, not in lung
+- Assessment for complications:
+  - Malposition
+  - Migration
+  - Associated injuries
+  - Device integrity
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Device visible (radiopaque)
+- Position assessment
+- Associated findings:
+  - Pneumothorax (from placement)
+  - Hemothorax
+  - Atelectasis
+  - Other complications
+- Serial imaging to monitor position
+
+CT scan findings:
+- More detailed visualization
+- Better assessment of complications
+- 3D reconstruction helpful
+- May be needed for complex cases
+
+RISK STRATIFICATION:
+Low risk:
+- Properly positioned device
+- No complications
+- Functioning appropriately
+- Stable position
+- Regular monitoring
+
+Moderate risk:
+- Some positioning concerns
+- Requires adjustment
+- Monitoring needed
+- Some risk of complications
+- Regular assessment
+
+High risk:
+- Malpositioned device
+- Signs of complications
+- Device malfunction
+- Associated injuries
+- Requires urgent intervention
+- Life-threatening if not corrected
+
+DIFFERENTIAL DIAGNOSIS:
+Issues to assess:
+- Proper vs. improper positioning
+- Normal vs. abnormal appearance
+- Complications vs. normal findings
+- Device integrity
+- Associated injuries
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Assess device position
+- Correct malposition if present
+- Treat complications:
+  - Pneumothorax (chest tube)
+  - Hemothorax (drainage)
+  - Infection (antibiotics, removal)
+- Ensure proper function
+- Regular monitoring
+
+Long-term treatment:
+- Regular position checks
+- Monitor for complications
+- Device maintenance
+- Regular assessment
+- Replacement if needed
+- Treatment of underlying condition
+
+Emergency interventions:
+- Urgent repositioning if malpositioned
+- Treatment of life-threatening complications
+- Device removal if causing harm
+- Supportive care
+- ICU management if severe
+
+FOLLOW-UP RECOMMENDATIONS:
+- Regular imaging to monitor position
+- Assess for complications
+- Monitor device function
+- Regular clinical assessment
+- More frequent if high-risk
+- Long-term monitoring
+
+COMPLICATIONS:
+Potential complications of support devices:
+- Malposition
+- Migration
+- Infection
+- Pneumothorax
+- Hemothorax
+- Vascular injury
+- Perforation
+- Device malfunction
+- Dislodgement
+
+PROGNOSIS:
+- Good if properly positioned and functioning
+- Complications can be serious
+- Early recognition important
+- Proper placement prevents complications
+- Most devices function well
+- Regular monitoring essential
+- Most complications treatable
+
+REFERENCES:
+- American Association for Respiratory Care (AARC) guidelines
+- Society of Critical Care Medicine (SCCM) guidelines
+- American College of Radiology (ACR) appropriateness criteria
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) guidelines
+

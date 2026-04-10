@@ -1,0 +1,163 @@
+DISEASE: Pleural Effusion
+
+DEFINITION:
+Pleural effusion refers to the abnormal accumulation of fluid in the pleural space between the parietal and visceral pleura. Effusions can be classified as transudative (low protein content, usually due to systemic factors like heart failure) or exudative (high protein content, usually due to local pleural disease like infection or malignancy). The volume can range from small (blunting of costophrenic angles) to massive (complete opacification of hemithorax). Pleural effusion is a common finding on chest radiography and often indicates underlying systemic or thoracic disease requiring investigation.
+
+CLINICAL PRESENTATION:
+Patients with pleural effusion may present with:
+- Dyspnea (most common symptom, severity depends on volume)
+- Chest pain (pleuritic, may be sharp)
+- Dry or productive cough
+- Orthopnea (difficulty breathing when lying on unaffected side)
+- Decreased breath sounds on affected side
+- Dullness to percussion
+- Decreased tactile fremitus
+- Signs of underlying cause:
+  - Heart failure (peripheral edema, elevated JVP)
+  - Infection (fever, chills)
+  - Malignancy (weight loss, fatigue)
+  - Pulmonary embolism (acute dyspnea, chest pain)
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pleural effusion:
+- Blunting of costophrenic angles (small effusions)
+- Meniscus sign (curved upper border)
+- Opacification of lower lung field
+- Mediastinal shift away from effusion (large effusions)
+- Inverted hemidiaphragm appearance
+- Lateral decubitus view shows layering
+- CT scan confirms presence and characteristics
+- Ultrasound useful for guidance of thoracentesis
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Blunting of costophrenic angles (earliest sign)
+- Meniscus-shaped upper border
+- Opacification with preserved lung markings
+- Mediastinal shift (large effusions)
+- Bilateral effusions (common in heart failure)
+- Loculated effusions may have atypical appearance
+- Lateral decubitus view confirms free-flowing fluid
+
+CT scan findings:
+- More sensitive than chest X-ray
+- Better visualization of small effusions
+- Can identify loculations
+- Shows associated lung or pleural abnormalities
+- Helps distinguish from other causes of opacity
+- May reveal underlying cause (mass, infection)
+
+Ultrasound:
+- Excellent for detecting small effusions
+- Useful for guiding thoracentesis
+- Can identify loculations
+- Shows echogenicity (may suggest exudate)
+- Real-time imaging during procedures
+
+RISK STRATIFICATION:
+Low risk:
+- Small, asymptomatic effusion
+- Transudative effusion in known heart failure
+- Stable, responding to diuretic therapy
+- No signs of infection or malignancy
+- Normal oxygen saturation
+- Outpatient management appropriate
+
+Moderate risk:
+- Moderate-sized effusion with symptoms
+- Exudative effusion requiring investigation
+- Associated with known underlying condition
+- Mild dyspnea
+- Requires thoracentesis for diagnosis
+- Hospitalization may be needed
+
+High risk:
+- Large or massive effusion
+- Signs of respiratory compromise
+- Hemodynamic instability
+- Empyema (infected effusion)
+- Malignant effusion
+- Bilateral large effusions
+- Rapid accumulation
+- Associated with tension (rare but life-threatening)
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic pleural effusion:
+- Atelectasis: May cause apparent effusion
+- Consolidation: Different radiographic appearance
+- Pleural thickening: More chronic, less fluid
+- Diaphragmatic elevation: May mimic small effusion
+- Pleural mass or tumor: May cause effusion
+- Subpulmonic effusion: May mimic elevated diaphragm
+- Loculated effusion: May have atypical appearance
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Assess for respiratory compromise
+- Oxygen therapy if hypoxemia present
+- Thoracentesis for:
+  - Diagnostic purposes (fluid analysis)
+  - Therapeutic purposes (relief of dyspnea)
+  - Large effusions causing symptoms
+- Treat underlying cause:
+  - Diuretics for heart failure
+  - Antibiotics for infection
+  - Chemotherapy/radiation for malignancy
+- Chest tube drainage if empyema or large effusion
+
+Long-term treatment:
+- Address underlying cause
+- Repeated thoracentesis if needed
+- Pleurodesis for recurrent malignant effusions
+- Indwelling pleural catheter for chronic effusions
+- Regular monitoring with chest imaging
+- Treatment of associated conditions
+
+Emergency interventions:
+- Urgent thoracentesis if respiratory compromise
+- Chest tube insertion if empyema
+- Urgent surgical intervention if indicated
+- Treatment of underlying emergency (MI, PE)
+- Supportive care (oxygen, ventilation if needed)
+
+FOLLOW-UP RECOMMENDATIONS:
+- Repeat chest X-ray after thoracentesis
+- Monitor for reaccumulation
+- Follow-up imaging at 1-2 weeks
+- Assess response to treatment of underlying cause
+- Long-term monitoring if chronic condition
+- Regular assessment if recurrent effusions
+- More frequent imaging if high-risk features
+
+COMPLICATIONS:
+Potential complications of pleural effusion:
+- Respiratory failure
+- Empyema (infected effusion)
+- Pleural thickening and fibrosis
+- Trapped lung (inability to re-expand)
+- Recurrent effusions
+- Complications of thoracentesis:
+  - Pneumothorax
+  - Bleeding
+  - Infection
+  - Re-expansion pulmonary edema
+- Chronic dyspnea if not treated
+
+PROGNOSIS:
+- Prognosis depends on underlying cause
+- Transudative effusions: Good prognosis if cause treatable
+- Exudative effusions: Variable, depends on cause
+- Malignant effusions: Poor prognosis, often recurrent
+- Empyema: Requires aggressive treatment
+- Most effusions resolve with treatment of underlying cause
+- Recurrent effusions may require pleurodesis
+- Early recognition and treatment improve outcomes
+
+REFERENCES:
+- American Thoracic Society (ATS) guidelines on pleural diseases
+- British Thoracic Society (BTS) pleural disease guidelines
+- European Respiratory Society (ERS) recommendations
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) guidelines
+

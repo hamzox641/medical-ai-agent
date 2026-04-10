@@ -1,0 +1,151 @@
+DISEASE: Pneumothorax
+
+DEFINITION:
+Pneumothorax refers to the presence of air in the pleural space between the parietal and visceral pleura, causing partial or complete collapse of the lung. It can be spontaneous (primary or secondary) or traumatic (iatrogenic or due to injury). Primary spontaneous pneumothorax occurs in otherwise healthy individuals, often tall, thin, young males. Secondary spontaneous pneumothorax occurs in patients with underlying lung disease (COPD, emphysema, cystic fibrosis). Tension pneumothorax is a life-threatening emergency requiring immediate intervention.
+
+CLINICAL PRESENTATION:
+Patients with pneumothorax may present with:
+- Acute onset dyspnea (most common)
+- Sharp chest pain (pleuritic)
+- Tachypnea
+- Tachycardia
+- Decreased breath sounds on affected side
+- Hyperresonance to percussion
+- Decreased tactile fremitus
+- Signs of tension pneumothorax (life-threatening):
+  - Severe dyspnea
+  - Hemodynamic instability
+  - Tracheal deviation away from affected side
+  - Distended neck veins
+  - Cyanosis
+- May be asymptomatic if small
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pneumothorax:
+- Visible pleural line (edge of collapsed lung)
+- Absence of lung markings beyond pleural line
+- Increased lucency in affected hemithorax
+- May show complete lung collapse
+- Mediastinal shift (tension pneumothorax)
+- Expiratory views may make small pneumothorax more visible
+- CT scan confirms diagnosis and shows underlying cause
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Visible pleural line
+- Absence of lung markings peripheral to line
+- Increased lucency
+- Complete or partial lung collapse
+- Mediastinal shift (tension)
+- Inverted hemidiaphragm (tension)
+- Associated findings (underlying lung disease)
+
+CT scan findings:
+- Confirms diagnosis
+- More sensitive for small pneumothorax
+- Shows underlying lung disease
+- Identifies cause (blebs, bullae, trauma)
+- Better visualization of complications
+- Useful for planning treatment
+
+RISK STRATIFICATION:
+Low risk:
+- Small pneumothorax (<20% collapse)
+- Asymptomatic or mild symptoms
+- Primary spontaneous pneumothorax
+- Stable vital signs
+- No signs of tension
+- Observation may be appropriate
+
+Moderate risk:
+- Moderate pneumothorax (20-50% collapse)
+- Symptoms present
+- Secondary pneumothorax
+- Requires intervention
+- May need chest tube
+- Hospitalization needed
+
+High risk:
+- Large pneumothorax (>50% collapse)
+- Tension pneumothorax (life-threatening)
+- Severe symptoms
+- Hemodynamic instability
+- Secondary pneumothorax with underlying lung disease
+- Bilateral pneumothorax
+- Requires urgent intervention
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic pneumothorax:
+- Bulla or large cyst
+- Skin fold artifact
+- Pneumomediastinum
+- Pneumopericardium
+- Diaphragmatic hernia
+- Atelectasis (different appearance)
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Assess for tension pneumothorax (urgent decompression if present)
+- Needle decompression for tension (second intercostal space, midclavicular line)
+- Oxygen therapy (speeds resolution)
+- Observation for small, asymptomatic primary pneumothorax
+- Needle aspiration for moderate primary pneumothorax
+- Chest tube insertion for:
+  - Large pneumothorax
+  - Secondary pneumothorax
+  - Recurrent pneumothorax
+  - Tension pneumothorax
+
+Long-term treatment:
+- Address underlying lung disease
+- Smoking cessation
+- Prevention of recurrence:
+  - Pleurodesis (chemical or surgical)
+  - Pleurectomy
+  - Bullectomy if bullae present
+- Regular monitoring
+- Patient education
+
+Emergency interventions:
+- Urgent needle decompression for tension pneumothorax
+- Immediate chest tube insertion
+- Surgical intervention if indicated
+- Treatment of underlying cause
+- Supportive care
+
+FOLLOW-UP RECOMMENDATIONS:
+- Repeat chest X-ray after intervention
+- Monitor for resolution
+- Assess for recurrence
+- Follow-up imaging
+- Regular monitoring if recurrent
+- More frequent follow-up if high-risk
+- Long-term monitoring if underlying lung disease
+
+COMPLICATIONS:
+Potential complications of pneumothorax:
+- Tension pneumothorax (life-threatening)
+- Recurrent pneumothorax
+- Persistent air leak
+- Infection (empyema)
+- Hemothorax (if traumatic)
+- Respiratory failure
+- Complications of treatment (infection, bleeding)
+
+PROGNOSIS:
+- Primary spontaneous pneumothorax: Generally good prognosis
+- Secondary pneumothorax: Worse prognosis due to underlying disease
+- Most cases resolve with appropriate treatment
+- Recurrence common (30-50% for primary)
+- Early recognition and treatment improve outcomes
+- Tension pneumothorax: Life-threatening if not treated promptly
+- Most patients do well with appropriate management
+
+REFERENCES:
+- British Thoracic Society (BTS) guidelines on pneumothorax
+- American College of Chest Physicians (ACCP) guidelines
+- European Respiratory Society (ERS) recommendations
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) guidelines
+

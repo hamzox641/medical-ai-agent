@@ -1,0 +1,143 @@
+DISEASE: Atelectasis
+
+DEFINITION:
+Atelectasis refers to the collapse or incomplete expansion of lung tissue, resulting in reduced or absent air content in the affected area. It can affect a portion of a lobe, an entire lobe, or multiple lobes. Atelectasis is a common finding on chest radiography and computed tomography (CT), often occurring as a secondary phenomenon rather than a primary disease process. The condition can be classified based on etiology (obstructive vs. non-obstructive) or radiographic appearance (lobar, segmental, subsegmental, or linear).
+
+CLINICAL PRESENTATION:
+Patients with atelectasis may present with varying symptoms depending on the extent and rapidity of lung collapse:
+- Dyspnea or shortness of breath (most common symptom)
+- Cough (may be non-productive or productive)
+- Chest pain or discomfort
+- Decreased oxygen saturation
+- Tachypnea
+- Fever (if associated with infection or post-operative)
+- Diminished breath sounds on auscultation
+- Dullness to percussion over affected area
+- Post-operative patients are particularly susceptible
+- Patients with neuromuscular disorders may have progressive atelectasis
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for atelectasis include:
+- Increased opacity in the affected lung region
+- Volume loss evidenced by displacement of fissures, mediastinum, or diaphragm
+- Crowding of bronchovascular markings
+- Air bronchograms may be present (if bronchi remain patent)
+- CT scan shows more detailed findings including:
+  - Complete or partial collapse of lung parenchyma
+  - Displacement of adjacent structures
+  - Associated pleural effusion may be present
+  - Underlying mass or obstruction may be visible
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Opacity with associated volume loss (key distinguishing feature from consolidation)
+- Displacement of interlobar fissures toward the collapsed area
+- Mediastinal shift toward the affected side
+- Elevation of the hemidiaphragm on the affected side
+- Crowding of pulmonary vessels and bronchi
+- Air bronchograms may be seen if bronchi remain patent
+
+CT scan findings:
+- More sensitive than chest X-ray for detecting small areas of atelectasis
+- Better visualization of underlying causes (tumors, mucus plugs, foreign bodies)
+- Can distinguish between obstructive and non-obstructive atelectasis
+- May show associated pleural effusion or pneumothorax
+- Contrast enhancement may help identify underlying masses
+
+RISK STRATIFICATION:
+Low risk:
+- Small subsegmental atelectasis in asymptomatic patients
+- Post-operative atelectasis resolving within 48-72 hours
+- Atelectasis associated with positioning (e.g., supine position)
+- No underlying structural abnormalities
+- Normal oxygen saturation
+- No signs of infection
+
+Moderate risk:
+- Lobar or segmental atelectasis persisting beyond 72 hours
+- Associated with mild symptoms (dyspnea on exertion)
+- Underlying chronic conditions (COPD, asthma)
+- Post-operative atelectasis not resolving with standard measures
+- Mild hypoxemia (SpO2 90-94%)
+- Presence of mucus plugs or secretions
+
+High risk:
+- Complete lung collapse
+- Bilateral atelectasis
+- Associated with severe hypoxemia (SpO2 <90%)
+- Signs of respiratory distress
+- Underlying malignancy or foreign body obstruction
+- Post-operative atelectasis with fever and signs of infection
+- Rapid progression
+- Associated with massive pleural effusion or pneumothorax
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic or be confused with atelectasis:
+- Consolidation (pneumonia): Similar opacity but without volume loss
+- Pleural effusion: May cause apparent atelectasis due to compression
+- Pneumothorax: Can cause collapse but with different radiographic appearance
+- Lung mass or tumor: May cause obstructive atelectasis
+- Chronic fibrotic changes: May cause volume loss but typically bilateral
+- Post-radiation fibrosis: Can mimic atelectasis radiographically
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Identify and address underlying cause
+- Oxygen therapy if hypoxemia present
+- Incentive spirometry and deep breathing exercises
+- Chest physiotherapy and postural drainage
+- Bronchoscopy if obstruction suspected (mucus plug, foreign body)
+- Suctioning if patient unable to clear secretions
+- Pain management (especially post-operative patients)
+
+Long-term treatment:
+- Treat underlying conditions (COPD, asthma, neuromuscular disorders)
+- Pulmonary rehabilitation for chronic cases
+- Continuous positive airway pressure (CPAP) or bilevel positive airway pressure (BiPAP) if indicated
+- Regular monitoring with chest imaging
+- Address risk factors (smoking cessation, weight management)
+
+Emergency interventions:
+- Urgent bronchoscopy for complete airway obstruction
+- Intubation and mechanical ventilation if respiratory failure
+- Thoracentesis if large pleural effusion causing compression
+- Surgical intervention if underlying mass or foreign body
+- Antibiotics if secondary infection present
+
+FOLLOW-UP RECOMMENDATIONS:
+- Repeat chest X-ray in 24-48 hours for post-operative atelectasis
+- Monitor oxygen saturation and respiratory rate
+- Assess response to treatment (clinical and radiographic)
+- If persistent beyond 72 hours, consider CT scan to identify underlying cause
+- Follow-up imaging at 1-2 weeks for resolution assessment
+- Long-term follow-up if underlying chronic condition present
+- Monitor for complications (infection, respiratory failure)
+
+COMPLICATIONS:
+Potential complications of atelectasis include:
+- Secondary infection (pneumonia) in collapsed lung segments
+- Respiratory failure if extensive or bilateral
+- Chronic atelectasis leading to fibrosis
+- Recurrent atelectasis in high-risk patients
+- Post-operative complications (prolonged hospital stay, increased morbidity)
+- Hypoxemia and its systemic effects
+- Development of bronchiectasis in chronic cases
+
+PROGNOSIS:
+- Most cases of atelectasis resolve with appropriate treatment
+- Post-operative atelectasis typically resolves within 48-72 hours
+- Prognosis depends on underlying cause and extent of collapse
+- Obstructive atelectasis requires removal of obstruction for resolution
+- Chronic atelectasis may lead to permanent changes
+- Early recognition and treatment improve outcomes
+- Patients with underlying lung disease have worse prognosis
+- Complete resolution more likely in acute, uncomplicated cases
+
+REFERENCES:
+- American Thoracic Society (ATS) guidelines on post-operative pulmonary complications
+- European Respiratory Society (ERS) recommendations on atelectasis management
+- National Institutes of Health (NIH) guidelines on respiratory care
+- Radiological Society of North America (RSNA) imaging guidelines
+- American College of Chest Physicians (ACCP) clinical practice guidelines
+- World Health Organization (WHO) recommendations on respiratory care
+

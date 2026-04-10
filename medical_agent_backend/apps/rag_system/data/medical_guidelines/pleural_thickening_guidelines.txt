@@ -1,0 +1,142 @@
+DISEASE: Pleural Thickening
+
+DEFINITION:
+Pleural thickening refers to the abnormal thickening of the pleural membranes, which can be focal or diffuse. It may result from various causes including asbestos exposure, previous pleural inflammation (pleurisy, empyema), trauma, or malignancy. Pleural thickening can be benign (reactive, post-inflammatory) or malignant (mesothelioma, metastatic disease). Radiographically, pleural thickening appears as increased opacity along the pleural surfaces, often with associated calcification in benign cases. Distinguishing benign from malignant pleural thickening is important for appropriate management.
+
+CLINICAL PRESENTATION:
+Patients with pleural thickening may present with:
+- Asymptomatic (often discovered incidentally)
+- Dyspnea (if extensive or bilateral)
+- Chest pain or discomfort
+- Reduced lung function (if extensive)
+- History of asbestos exposure (important)
+- History of previous pleural disease
+- Signs of underlying cause
+- May have associated pleural effusion
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pleural thickening:
+- Increased opacity along pleural surfaces
+- May be focal or diffuse
+- Unilateral or bilateral
+- Associated calcification (suggests benign, asbestos-related)
+- Smooth vs. nodular appearance
+- CT scan shows more detailed findings:
+  - Thickness measurement
+  - Nodularity (suggests malignancy)
+  - Associated effusion
+  - Underlying lung changes
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Increased opacity along pleural surfaces
+- May be subtle or obvious
+- Calcification may be visible
+- Associated findings (effusion, lung changes)
+- May cause apparent volume loss
+
+CT scan findings:
+- More sensitive than chest X-ray
+- Shows detailed features:
+  - Thickness (measurement possible)
+  - Smooth vs. nodular
+  - Calcification
+  - Associated effusion
+  - Underlying lung changes
+- Better characterization
+- Guides biopsy if needed
+
+RISK STRATIFICATION:
+Low risk:
+- Focal, smooth pleural thickening
+- Stable over time
+- No concerning features
+- Benign calcification
+- No associated findings
+- Low-risk patient
+
+Moderate risk:
+- Moderate thickening with some features
+- Requires monitoring
+- May need further investigation
+- Some risk factors present
+- Regular follow-up needed
+
+High risk:
+- Diffuse, nodular thickening
+- Rapid progression
+- Associated effusion
+- History of asbestos exposure
+- Signs suggesting malignancy
+- Requires biopsy
+- High-risk features present
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may cause pleural thickening:
+- Asbestos-related pleural disease
+- Previous pleurisy or empyema
+- Trauma (hemothorax)
+- Malignant mesothelioma
+- Metastatic disease
+- Tuberculosis
+- Rheumatoid arthritis
+- Post-radiation changes
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Characterize thickening (CT scan essential)
+- Assess for malignancy risk
+- History of asbestos exposure important
+- Consider biopsy if concerning features
+- Evaluate for associated conditions
+- Multidisciplinary evaluation if malignant
+
+Long-term treatment:
+- Regular monitoring if benign
+- Treatment of underlying cause
+- Address risk factors (asbestos exposure)
+- Surgical intervention if malignant (mesothelioma)
+- Treatment of complications
+- Regular follow-up imaging
+- Supportive care
+
+Emergency interventions:
+- Usually not emergency
+- Treatment of complications
+- Urgent evaluation if rapid progression
+- Treatment of associated emergencies
+
+FOLLOW-UP RECOMMENDATIONS:
+- Regular imaging to monitor
+- More frequent if high-risk features
+- Long-term monitoring if asbestos exposure
+- Regular assessment of symptoms
+- Monitor for progression
+- Annual follow-up for some cases
+
+COMPLICATIONS:
+Potential complications of pleural thickening:
+- Reduced lung function
+- Restrictive lung disease
+- Malignancy (mesothelioma)
+- Associated pleural effusion
+- Chronic symptoms
+- Reduced quality of life
+
+PROGNOSIS:
+- Benign thickening: Generally good prognosis
+- Malignant thickening: Poor prognosis
+- Depends on underlying cause
+- Early detection important
+- Regular monitoring essential
+- Prognosis worse with malignancy
+- Most benign cases stable
+
+REFERENCES:
+- American Thoracic Society (ATS) guidelines
+- European Respiratory Society (ERS) guidelines
+- Asbestos-related disease guidelines
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) guidelines
+

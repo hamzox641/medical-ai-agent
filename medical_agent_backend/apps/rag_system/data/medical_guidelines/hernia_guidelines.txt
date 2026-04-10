@@ -1,0 +1,157 @@
+DISEASE: Diaphragmatic Hernia
+
+DEFINITION:
+Diaphragmatic hernia refers to the protrusion of abdominal contents through a defect in the diaphragm into the thoracic cavity. Hernias can be congenital (present at birth, often with associated anomalies) or acquired (traumatic, iatrogenic, or due to increased intra-abdominal pressure). The most common type is hiatal hernia (stomach herniating through esophageal hiatus), but other types include Bochdalek hernia (posterolateral), Morgagni hernia (anterior), and traumatic hernias. Radiographically, diaphragmatic hernias manifest as abnormal opacities or air-filled structures in the lower chest, often with displacement of normal structures.
+
+CLINICAL PRESENTATION:
+Patients with diaphragmatic hernia may present with:
+- Asymptomatic (often discovered incidentally)
+- Dyspnea (if large hernia compressing lung)
+- Chest pain or discomfort
+- Gastrointestinal symptoms (especially hiatal hernia):
+  - Heartburn
+  - Regurgitation
+  - Dysphagia
+  - Epigastric pain
+- Bowel obstruction symptoms (if incarcerated):
+  - Abdominal pain
+  - Nausea and vomiting
+  - Distension
+- Respiratory symptoms (if large hernia)
+- Signs of bowel obstruction (if incarcerated)
+- May be asymptomatic and discovered on imaging
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for diaphragmatic hernia:
+- Abnormal opacity or air-filled structure in lower chest
+- Displacement of normal structures
+- Continuity with abdominal contents
+- Hiatal hernia: Air-fluid level behind heart
+- Bochdalek hernia: Posterolateral location
+- Morgagni hernia: Anterior location
+- CT scan confirms diagnosis and shows contents
+- Barium studies useful for hiatal hernia
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Abnormal opacity in lower chest
+- Air-filled structures (bowel) in chest
+- Displacement of mediastinum
+- Hiatal hernia: Retrocardiac air-fluid level
+- Large hernias may cause lung compression
+- May see bowel gas pattern in chest
+
+CT scan findings:
+- Confirms diagnosis
+- Shows hernia contents (stomach, bowel, omentum)
+- Identifies defect location and size
+- Shows associated findings (compression, obstruction)
+- Better visualization than chest X-ray
+- May show complications (incarceration, strangulation)
+
+Barium studies:
+- Useful for hiatal hernia
+- Shows gastroesophageal junction location
+- Assesses for reflux
+- May show sliding vs. paraesophageal hernia
+
+RISK STRATIFICATION:
+Low risk:
+- Small, asymptomatic hernia
+- Hiatal hernia without symptoms
+- No signs of complications
+- Incidental finding
+- No intervention needed
+- Regular monitoring
+
+Moderate risk:
+- Moderate-sized hernia with symptoms
+- Hiatal hernia with GERD symptoms
+- Requires medical management
+- May need surgical evaluation
+- Some risk of complications
+
+High risk:
+- Large hernia causing compression
+- Signs of incarceration or strangulation
+- Bowel obstruction
+- Respiratory compromise
+- Requires urgent surgical intervention
+- Traumatic hernia
+- Life-threatening complications
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic diaphragmatic hernia:
+- Elevated diaphragm: May mimic hernia
+- Eventration: Weakness without defect
+- Diaphragmatic paralysis: Different cause
+- Subpulmonic effusion: May mimic hernia
+- Lower lobe consolidation: Different appearance
+- Pleural mass: Different characteristics
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Assess for complications (obstruction, strangulation)
+- Urgent surgical consultation if incarcerated
+- Supportive care
+- Treatment of symptoms
+- Medical management for hiatal hernia (PPIs, antacids)
+
+Long-term treatment:
+- Medical management for hiatal hernia:
+  - Proton pump inhibitors
+  - Lifestyle modifications (diet, elevation)
+  - Weight loss if indicated
+- Surgical repair if:
+  - Large symptomatic hernia
+  - Complications
+  - Failed medical management
+  - Paraesophageal hernia (higher risk)
+- Regular monitoring
+- Treatment of associated conditions
+
+Emergency interventions:
+- Urgent surgical repair if incarcerated or strangulated
+- Treatment of bowel obstruction
+- Supportive care (IV fluids, NG tube)
+- Treatment of respiratory compromise
+- Management of complications
+
+FOLLOW-UP RECOMMENDATIONS:
+- Regular monitoring if asymptomatic
+- Assess for symptom progression
+- Follow-up imaging if indicated
+- Monitor for complications
+- Regular assessment if surgical repair
+- More frequent follow-up if high-risk features
+- Long-term monitoring for recurrence
+
+COMPLICATIONS:
+Potential complications of diaphragmatic hernia:
+- Incarceration (trapped contents)
+- Strangulation (compromised blood supply)
+- Bowel obstruction
+- Respiratory compromise (large hernias)
+- Gastroesophageal reflux (hiatal hernia)
+- Esophagitis and Barrett's esophagus
+- Recurrence after repair
+- Surgical complications
+
+PROGNOSIS:
+- Most hernias have good prognosis
+- Hiatal hernias often managed medically
+- Surgical repair generally successful
+- Prognosis worse with complications
+- Early recognition and treatment improve outcomes
+- Most patients do well with appropriate management
+- Recurrence possible but uncommon
+- Quality of life can be improved with treatment
+
+REFERENCES:
+- American College of Surgeons guidelines
+- Society of American Gastrointestinal and Endoscopic Surgeons (SAGES) guidelines
+- European Association for Endoscopic Surgery guidelines
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) guidelines
+

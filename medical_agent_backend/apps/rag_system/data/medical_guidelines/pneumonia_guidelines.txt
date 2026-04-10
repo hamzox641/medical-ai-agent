@@ -1,0 +1,164 @@
+DISEASE: Pneumonia
+
+DEFINITION:
+Pneumonia is an infection of the lung parenchyma characterized by inflammation and consolidation of alveolar airspaces. It can be caused by bacteria, viruses, fungi, or other pathogens. Pneumonia is classified as community-acquired (CAP), hospital-acquired (HAP), ventilator-associated (VAP), or healthcare-associated (HCAP). Radiographically, pneumonia manifests as consolidation, typically with air bronchograms, and may be lobar, segmental, or patchy in distribution. It is a leading cause of morbidity and mortality worldwide, particularly in vulnerable populations.
+
+CLINICAL PRESENTATION:
+Patients with pneumonia typically present with:
+- Fever and chills (especially bacterial)
+- Productive cough with purulent or blood-tinged sputum
+- Dyspnea and tachypnea
+- Chest pain (pleuritic)
+- Malaise and fatigue
+- Rigors (bacterial pneumonia)
+- Confusion (especially elderly)
+- Signs of systemic infection:
+  - Elevated white blood cell count
+  - Elevated inflammatory markers (CRP, procalcitonin)
+- Decreased oxygen saturation
+- Dullness to percussion
+- Bronchial breath sounds
+- Increased vocal fremitus
+- Rales or crackles
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pneumonia:
+- Consolidation with air bronchograms
+- Lobar, segmental, or patchy distribution
+- May be unilateral or bilateral
+- Associated findings:
+  - Pleural effusion (parapneumonic)
+  - Cavitation (certain organisms)
+  - Lymphadenopathy
+- CT scan shows more detailed findings:
+  - Ground-glass opacity may surround consolidation
+  - Tree-in-bud pattern (bronchopneumonia)
+  - Better visualization of complications
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Consolidation (homogeneous opacity)
+- Air bronchograms (key feature)
+- Lobar or segmental distribution
+- Pleural effusion (parapneumonic)
+- Cavitation (necrotizing pneumonia)
+- Hilar lymphadenopathy
+- Rapid changes over days
+
+CT scan findings:
+- More sensitive than chest X-ray
+- Shows detailed pattern:
+  - Consolidation
+  - Ground-glass opacity
+  - Tree-in-bud pattern
+- Better visualization of complications
+- Identifies underlying causes
+- Contrast enhancement helps identify abscesses
+
+RISK STRATIFICATION:
+Low risk:
+- Community-acquired pneumonia in healthy, young patient
+- Mild symptoms
+- Normal oxygen saturation
+- CURB-65 score 0-1
+- Outpatient management appropriate
+- Rapid response to antibiotics
+
+Moderate risk:
+- Moderate symptoms
+- Mild hypoxemia (SpO2 90-94%)
+- CURB-65 score 2
+- Requires hospitalization
+- May need oxygen therapy
+- Underlying comorbidities
+
+High risk:
+- Severe pneumonia
+- Severe hypoxemia (SpO2 <90%)
+- CURB-65 score 3-5
+- Signs of respiratory failure
+- Hemodynamic instability
+- Septic shock
+- Multilobar involvement
+- Immunocompromised patient
+- Requires ICU admission
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic pneumonia:
+- Atelectasis (with volume loss)
+- Pulmonary edema
+- Pulmonary embolism with infarction
+- Lung mass or tumor
+- Aspiration
+- Drug-induced lung injury
+- Cryptogenic organizing pneumonia
+- Radiation pneumonitis
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Assess severity (CURB-65, PSI score)
+- Obtain blood cultures and sputum cultures
+- Start empiric antibiotics based on:
+  - Setting (community vs. hospital)
+  - Patient risk factors
+  - Local resistance patterns
+- Oxygen therapy if hypoxemia
+- Supportive care (hydration, antipyretics)
+- Consider chest CT if diagnosis unclear
+
+Long-term treatment:
+- Complete course of antibiotics (typically 7-14 days)
+- Follow-up imaging to assess resolution
+- Treatment of complications
+- Address risk factors
+- Vaccination (pneumococcal, influenza)
+- Regular monitoring
+
+Emergency interventions:
+- Urgent intubation if respiratory failure
+- Mechanical ventilation if needed
+- Vasopressor support if septic shock
+- Urgent bronchoscopy if obstruction
+- Thoracentesis if large effusion
+- Surgical intervention if abscess or empyema
+- ICU admission if severe
+
+FOLLOW-UP RECOMMENDATIONS:
+- Repeat chest X-ray in 48-72 hours for severe cases
+- Follow-up imaging at 4-6 weeks
+- Monitor clinical response
+- Assess for complications
+- Long-term follow-up if underlying condition
+- Vaccination for prevention
+- More frequent imaging if slow resolution
+
+COMPLICATIONS:
+Potential complications of pneumonia:
+- Respiratory failure
+- Sepsis and septic shock
+- Lung abscess
+- Empyema
+- ARDS
+- Pleural effusion
+- Cavitation
+- Chronic changes
+- Recurrent infections
+
+PROGNOSIS:
+- Most cases resolve with appropriate antibiotics
+- Early recognition and treatment improve outcomes
+- Prognosis worse with severe disease or comorbidities
+- Elderly and immunocompromised have worse prognosis
+- Most uncomplicated cases resolve completely
+- Prevention through vaccination improves outcomes
+- Appropriate antibiotic selection important
+
+REFERENCES:
+- American Thoracic Society (ATS) guidelines on community-acquired pneumonia
+- Infectious Diseases Society of America (IDSA) pneumonia guidelines
+- British Thoracic Society (BTS) guidelines
+- European Respiratory Society (ERS) recommendations
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) pneumonia treatment guidelines
+

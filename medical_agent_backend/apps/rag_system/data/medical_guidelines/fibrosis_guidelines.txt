@@ -1,0 +1,155 @@
+DISEASE: Pulmonary Fibrosis
+
+DEFINITION:
+Pulmonary fibrosis refers to the formation of excess fibrous connective tissue in the lungs, leading to scarring and stiffening of lung tissue. This results in impaired gas exchange and reduced lung compliance. Fibrosis can be idiopathic (idiopathic pulmonary fibrosis, IPF) or secondary to various causes including occupational exposures, medications, radiation, connective tissue diseases, or chronic inflammation. Radiographically, fibrosis manifests as reticular opacities, honeycombing, and traction bronchiectasis, typically in a peripheral and basal distribution.
+
+CLINICAL PRESENTATION:
+Patients with pulmonary fibrosis typically present with:
+- Progressive dyspnea (most common symptom)
+- Dry cough (non-productive)
+- Fatigue and exercise intolerance
+- Weight loss
+- Clubbing (digital clubbing in advanced cases)
+- Fine inspiratory crackles (Velcro-like) on auscultation
+- Signs of pulmonary hypertension in advanced disease
+- Signs of right heart failure (cor pulmonale) in end-stage disease
+- Gradual onset and progression
+- May have associated symptoms of underlying cause (connective tissue disease, occupational exposure)
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pulmonary fibrosis:
+- Reticular opacities (fine or coarse)
+- Honeycombing (end-stage finding)
+- Traction bronchiectasis
+- Lower lobe and peripheral predominance (typical for IPF)
+- Volume loss
+- CT scan shows more detailed findings:
+  - Ground-glass opacity (may indicate active inflammation)
+  - Reticular pattern
+  - Honeycombing
+  - Traction bronchiectasis
+  - Architectural distortion
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Reticular opacities (fine lines)
+- Lower lobe predominance
+- Volume loss
+- Honeycombing in advanced disease
+- May be subtle in early stages
+- Bilateral involvement (usually)
+
+High-resolution CT (HRCT) findings:
+- Gold standard for diagnosis
+- Shows detailed pattern:
+  - Usual interstitial pneumonia (UIP) pattern: Lower lobe, peripheral, honeycombing
+  - Non-specific interstitial pneumonia (NSIP) pattern: More symmetric, ground-glass
+  - Other patterns depending on cause
+- Traction bronchiectasis
+- Honeycombing (end-stage)
+- Ground-glass opacity (may indicate active disease)
+- Distribution helps identify pattern and cause
+
+RISK STRATIFICATION:
+Low risk:
+- Early, mild fibrosis
+- Minimal symptoms
+- Normal or near-normal pulmonary function
+- No signs of progression
+- Identified and treatable cause
+- Stable disease
+
+Moderate risk:
+- Moderate fibrosis with symptoms
+- Reduced exercise tolerance
+- Mild to moderate pulmonary function impairment
+- Signs of progression
+- Requires treatment
+- Regular monitoring needed
+
+High risk:
+- Severe, extensive fibrosis
+- Severe symptoms and functional impairment
+- Rapid progression
+- Signs of respiratory failure
+- Pulmonary hypertension
+- Cor pulmonale
+- May need lung transplantation evaluation
+- Poor prognosis
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic pulmonary fibrosis:
+- Chronic hypersensitivity pneumonitis: Similar pattern but different history
+- Connective tissue disease-associated ILD: Similar pattern, different cause
+- Drug-induced lung disease: History of medication exposure
+- Asbestosis: Occupational history, pleural plaques
+- Sarcoidosis: Upper lobe predominance, different pattern
+- Chronic aspiration: Different distribution
+- Radiation pneumonitis: History of radiation, different distribution
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Identify and treat underlying cause if possible
+- Remove exposure (occupational, medications)
+- Oxygen therapy if hypoxemia
+- Pulmonary rehabilitation
+- Treatment of complications
+- Supportive care
+
+Long-term treatment:
+- Antifibrotic medications (pirfenidone, nintedanib) for IPF
+- Immunosuppression for certain causes (connective tissue disease)
+- Long-term oxygen therapy if chronic hypoxemia
+- Pulmonary rehabilitation
+- Treatment of comorbidities
+- Regular monitoring and follow-up
+- Consideration of lung transplantation evaluation
+- Treatment of complications (pulmonary hypertension, cor pulmonale)
+
+Emergency interventions:
+- Treatment of acute exacerbations
+- Non-invasive ventilation if respiratory failure
+- Intubation and mechanical ventilation if severe failure
+- Treatment of complications
+- Management of pulmonary hypertension
+
+FOLLOW-UP RECOMMENDATIONS:
+- Regular pulmonary function testing (every 3-6 months)
+- High-resolution CT at intervals
+- Monitor for progression
+- Assess functional status
+- Regular assessment of symptoms
+- More frequent follow-up if unstable or progressive
+- Monitor for complications
+- Regular assessment for transplantation candidacy
+
+COMPLICATIONS:
+Potential complications of pulmonary fibrosis:
+- Respiratory failure
+- Pulmonary hypertension
+- Cor pulmonale
+- Acute exacerbations (rapid worsening)
+- Pneumothorax
+- Infections
+- Lung cancer (increased risk)
+- Chronic hypoxemia
+- Reduced quality of life
+
+PROGNOSIS:
+- Variable depending on cause and pattern
+- IPF has poor prognosis (median survival 3-5 years)
+- Some forms have better prognosis
+- Antifibrotic medications may slow progression
+- Early detection and treatment may improve outcomes
+- Lung transplantation may be option for selected patients
+- Prognosis worse with rapid progression
+- Quality of life can be improved with supportive care
+
+REFERENCES:
+- American Thoracic Society (ATS) guidelines on idiopathic pulmonary fibrosis
+- European Respiratory Society (ERS) IPF guidelines
+- National Institutes of Health (NIH) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- Fleischner Society guidelines on interstitial lung disease
+- World Health Organization (WHO) guidelines
+

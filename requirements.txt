@@ -1,0 +1,65 @@
+# Django & REST Framework
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.0
+django-environ==0.11.2
+psycopg2-binary==2.9.9
+
+# AI & ML
+# Python 3.12 compatibility: torch 2.1.0 is not available, so use the
+# matching torch/torchvision pair supported by current pip index.
+torch==2.2.2
+torchvision==0.17.2
+torchxrayvision==1.2.1
+monai==1.3.0
+scikit-image==0.22.0
+opencv-python==4.8.1.78
+numpy==1.26.4
+pandas==2.1.3
+# sentence-transformers 3.0.1 requires transformers >= 4.34.0.
+# Use a modern stable version with Python 3.12 wheels.
+transformers==4.41.2
+
+# DICOM
+pydicom==2.4.3
+SimpleITK==2.3.1
+
+# Celery (Tâches asynchrones)
+celery==5.3.4
+redis==5.0.1
+
+# Storage
+Pillow==10.1.0
+boto3==1.29.7  # Si AWS S3
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+matplotlib==3.8.2
+chromadb==0.5.5
+sentence-transformers==3.0.1
+pydantic==2.8.2
+
+# LangChain stack
+langchain==0.2.14
+langchain-core==0.2.33
+langchain-community==0.2.12
+langchain-openai==0.1.22
+langchain-anthropic==0.1.23
+langchain-google-genai==1.0.10
+langchain-chroma==0.1.2
+langchain-huggingface==0.0.3
+langchain-text-splitters==0.2.2
+openai==1.43.0
+anthropic==0.34.2
+google-generativeai==0.7.2
+PyPDF2==3.0.1
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+factory-boy==3.3.0
+
+# Production
+gunicorn==21.2.0
+whitenoise==6.6.0

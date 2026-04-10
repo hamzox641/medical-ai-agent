@@ -1,0 +1,171 @@
+DISEASE: Pulmonary Edema
+
+DEFINITION:
+Pulmonary edema refers to the abnormal accumulation of fluid in the lung interstitium and alveoli, resulting in impaired gas exchange. It can be classified as cardiogenic (due to increased pulmonary capillary pressure from heart failure) or non-cardiogenic (due to increased capillary permeability, as in acute respiratory distress syndrome). Radiographically, pulmonary edema manifests as increased lung opacity, typically bilateral and symmetric, with characteristic patterns depending on the stage and cause. It is a medical emergency requiring prompt recognition and treatment.
+
+CLINICAL PRESENTATION:
+Patients with pulmonary edema may present with:
+- Severe dyspnea and orthopnea
+- Paroxysmal nocturnal dyspnea
+- Pink, frothy sputum
+- Tachypnea and increased work of breathing
+- Tachycardia
+- Hypoxemia (often severe)
+- Anxiety and restlessness
+- Diaphoresis
+- Cyanosis in severe cases
+- Signs of heart failure (elevated jugular venous pressure, peripheral edema)
+- Rales (crackles) on auscultation
+- Wheezing may be present ("cardiac asthma")
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pulmonary edema:
+- Bilateral, symmetric increased opacity (most common pattern)
+- Interstitial edema pattern:
+  - Kerley B lines (horizontal lines in lower lung zones)
+  - Peribronchial cuffing
+  - Thickened interlobular septa
+- Alveolar edema pattern:
+  - Bilateral airspace opacities
+  - Perihilar "bat wing" distribution
+  - Air bronchograms may be present
+- Associated findings:
+  - Cardiomegaly (in cardiogenic edema)
+  - Pleural effusions (often bilateral)
+  - Upper lobe diversion (redistribution of pulmonary vessels)
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Bilateral, symmetric opacities
+- Perihilar distribution ("bat wing" pattern) in alveolar edema
+- Interstitial pattern with Kerley B lines
+- Cardiomegaly (if cardiogenic)
+- Pleural effusions (often bilateral)
+- Upper lobe vascular redistribution
+- Air bronchograms in alveolar edema
+- Rapid changes over hours (distinguishes from other causes)
+
+CT scan findings:
+- More sensitive for detecting early interstitial edema
+- Shows ground-glass opacities
+- Thickened interlobular septa
+- Pleural effusions
+- Can help distinguish cardiogenic from non-cardiogenic edema
+- May show underlying cardiac abnormalities
+
+Echocardiography:
+- Essential for assessing cardiac function
+- Identifies left ventricular dysfunction
+- Assesses valvular function
+- Measures ejection fraction
+- Detects wall motion abnormalities
+
+RISK STRATIFICATION:
+Low risk:
+- Mild interstitial edema in stable patient
+- Responding to diuretic therapy
+- Normal or mildly reduced oxygen saturation
+- No signs of respiratory distress
+- Underlying cause identified and treatable
+- Outpatient management possible
+
+Moderate risk:
+- Moderate alveolar edema
+- Requires oxygen therapy
+- Mild to moderate hypoxemia (SpO2 85-94%)
+- Some signs of respiratory distress
+- Requires hospitalization
+- May need non-invasive ventilation
+
+High risk:
+- Severe alveolar edema
+- Severe hypoxemia (SpO2 <85%)
+- Signs of respiratory failure
+- Hemodynamic instability
+- Cardiogenic shock
+- Requires intubation and mechanical ventilation
+- Non-cardiogenic edema (ARDS)
+- Bilateral extensive involvement
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may mimic pulmonary edema:
+- Pneumonia: May be bilateral but usually asymmetric
+- Acute respiratory distress syndrome (ARDS): Non-cardiogenic edema
+- Aspiration: Often asymmetric, in dependent regions
+- Interstitial lung disease: More chronic, less acute
+- Drug-induced lung injury: History of medication exposure
+- Pulmonary hemorrhage: May have hemoptysis
+- Alveolar proteinosis: More chronic presentation
+- Lymphangitic carcinomatosis: More chronic, asymmetric
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Oxygen therapy (high-flow if needed)
+- Non-invasive ventilation (CPAP/BiPAP) if appropriate
+- Intubation and mechanical ventilation if respiratory failure
+- Diuretics (furosemide) for cardiogenic edema
+- Afterload reduction (nitroglycerin, nitroprusside)
+- Morphine for anxiety and preload reduction (use cautiously)
+- Treat underlying cause (heart failure, myocardial infarction)
+- Continuous monitoring (oxygen saturation, blood pressure, ECG)
+
+Long-term treatment:
+- Guideline-directed medical therapy for heart failure:
+  - ACE inhibitors or ARBs
+  - Beta-blockers (when stable)
+  - Aldosterone antagonists
+  - Diuretics as needed
+- Treatment of underlying cardiac conditions
+- Lifestyle modifications (sodium restriction, fluid management)
+- Regular monitoring and follow-up
+- Device therapy if indicated (ICD, CRT)
+
+Emergency interventions:
+- Urgent intubation if respiratory failure
+- Mechanical ventilation with PEEP
+- Inotropic support if cardiogenic shock
+- Vasopressor support if needed
+- Urgent cardiology consultation
+- Consider extracorporeal membrane oxygenation (ECMO) in severe cases
+- Urgent treatment of underlying cause (PCI for MI, valve surgery)
+
+FOLLOW-UP RECOMMENDATIONS:
+- Monitor response to treatment (clinical and radiographic)
+- Repeat chest X-ray within 24-48 hours
+- Assess for resolution of edema
+- Echocardiography to assess cardiac function
+- Long-term follow-up for heart failure
+- Monitor for recurrence
+- Adjust medications based on response
+- Regular assessment of functional status
+
+COMPLICATIONS:
+Potential complications of pulmonary edema:
+- Respiratory failure requiring mechanical ventilation
+- Cardiogenic shock
+- Arrhythmias
+- Acute kidney injury (from diuretics or low cardiac output)
+- Thromboembolism
+- Prolonged mechanical ventilation
+- Ventilator-associated pneumonia
+- Chronic heart failure
+- Death in severe, untreated cases
+
+PROGNOSIS:
+- Prognosis depends on underlying cause and severity
+- Cardiogenic edema: Generally good prognosis if heart failure treatable
+- Non-cardiogenic edema (ARDS): Variable, often worse prognosis
+- Early recognition and treatment improve outcomes
+- Severe cases have significant mortality
+- Most cases respond to appropriate treatment
+- Recurrence possible if underlying cause not addressed
+- Long-term outcomes depend on cardiac function and comorbidities
+
+REFERENCES:
+- American Heart Association (AHA) guidelines on heart failure
+- European Society of Cardiology (ESC) heart failure guidelines
+- American Thoracic Society (ATS) guidelines on ARDS
+- National Institutes of Health (NIH) guidelines on respiratory failure
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) cardiovascular disease guidelines
+

@@ -1,0 +1,44 @@
+# Base de donnees
+db.sqlite3
+medical_agent_backend/db.sqlite3
+
+# Fichiers media generes
+media/uploads/
+media/visualizations/
+media/results/
+media/
+medical_agent_backend/media/uploads/
+medical_agent_backend/media/visualizations/
+medical_agent_backend/media/results/
+medical_agent_backend/media/
+
+# ChromaDB
+apps/rag_system/data/embeddings/
+medical_agent_backend/apps/rag_system/data/embeddings/
+
+# Logs
+logs/
+medical_agent_backend/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+.env.local
+.env.*.local
+venv/
+.venv/
+.venv
+.vscode/
+.codex
+.codex/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Modeles ML locaux
+*.pth
+*.pt
+*.ckpt

@@ -1,0 +1,158 @@
+DISEASE: Pulmonary Mass
+
+DEFINITION:
+A pulmonary mass is defined as a well-circumscribed opacity in the lung measuring greater than 3 cm in diameter. Masses can be benign or malignant, with primary lung cancer being the most common malignant cause. Benign causes include granulomas, hamartomas, and other benign tumors. The distinction between a mass and a nodule is primarily based on size (nodules are <3 cm). Radiographically, masses appear as rounded or irregular opacities, and their characteristics (margins, density, growth rate) help distinguish benign from malignant lesions. Early detection and characterization are crucial for appropriate management.
+
+CLINICAL PRESENTATION:
+Patients with pulmonary mass may present with:
+- Asymptomatic (often discovered incidentally)
+- Cough (persistent, may be productive)
+- Hemoptysis
+- Chest pain
+- Dyspnea
+- Weight loss
+- Fatigue
+- Signs of advanced disease:
+  - Hoarseness (recurrent laryngeal nerve involvement)
+  - Superior vena cava syndrome
+  - Horner's syndrome
+  - Paraneoplastic syndromes
+- May have symptoms related to metastases
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pulmonary mass:
+- Well-circumscribed opacity >3 cm
+- Characteristics suggesting malignancy:
+  - Irregular or spiculated margins
+  - Rapid growth
+  - Associated findings (pleural effusion, lymphadenopathy)
+- Characteristics suggesting benignity:
+  - Smooth margins
+  - Stable size
+  - Calcification (popcorn, central, or diffuse)
+  - Fat density (hamartoma)
+- CT scan essential for characterization
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Rounded or irregular opacity >3 cm
+- May have irregular margins
+- Associated findings:
+  - Pleural effusion
+  - Hilar or mediastinal lymphadenopathy
+  - Atelectasis
+  - Rib destruction (if invasive)
+
+CT scan findings:
+- Essential for characterization
+- Shows detailed features:
+  - Margins (smooth vs. spiculated)
+  - Density (solid, part-solid, ground-glass)
+  - Enhancement pattern
+  - Calcification
+  - Fat content
+- PET-CT useful for staging
+- Shows associated findings (lymphadenopathy, metastases)
+- Guides biopsy planning
+
+RISK STRATIFICATION:
+Low risk:
+- Small mass with benign features
+- Stable size over time
+- Smooth margins
+- Calcification suggesting benignity
+- No associated findings
+- Low-risk patient (non-smoker, young)
+
+Moderate risk:
+- Mass with indeterminate features
+- Moderate size
+- Some concerning features
+- Requires further investigation
+- May need biopsy
+- Regular monitoring
+
+High risk:
+- Large mass with malignant features
+- Spiculated margins
+- Rapid growth
+- Associated findings (effusion, lymphadenopathy)
+- High-risk patient (smoker, older age)
+- Signs of advanced disease
+- Requires urgent evaluation
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may present as pulmonary mass:
+- Primary lung cancer (adenocarcinoma, squamous cell, etc.)
+- Metastases
+- Benign tumors (hamartoma, granuloma)
+- Infectious (tuberculoma, fungal ball)
+- Inflammatory pseudotumor
+- Round pneumonia
+- Pulmonary sequestration
+- Arteriovenous malformation
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Characterize mass (CT scan essential)
+- Assess for malignancy risk
+- Consider PET-CT for staging if malignant
+- Biopsy if indicated:
+  - CT-guided biopsy
+  - Bronchoscopy with biopsy
+  - Surgical biopsy
+- Staging if malignant
+- Multidisciplinary team evaluation
+
+Long-term treatment:
+- Surgical resection if malignant and resectable
+- Chemotherapy and/or radiation if indicated
+- Targeted therapy if specific mutations
+- Immunotherapy if appropriate
+- Regular monitoring and follow-up
+- Treatment of metastases if present
+- Supportive care
+
+Emergency interventions:
+- Treatment of complications (hemoptysis, obstruction)
+- Urgent surgical intervention if indicated
+- Treatment of emergencies (SVC syndrome)
+- Supportive care for advanced disease
+
+FOLLOW-UP RECOMMENDATIONS:
+- Regular imaging to monitor size
+- More frequent imaging if high-risk features
+- Post-treatment surveillance if malignant
+- Regular assessment of symptoms
+- Monitor for recurrence if treated
+- Long-term follow-up if benign
+- More frequent follow-up if concerning features
+
+COMPLICATIONS:
+Potential complications of pulmonary mass:
+- Malignancy and metastases
+- Hemoptysis
+- Airway obstruction
+- Pleural effusion
+- Paraneoplastic syndromes
+- Local invasion
+- Recurrence after treatment
+
+PROGNOSIS:
+- Depends on whether benign or malignant
+- Benign masses: Excellent prognosis
+- Malignant masses: Depends on stage and type
+- Early detection improves outcomes
+- Surgical resection if early-stage cancer
+- Prognosis worse with advanced disease
+- Regular screening may improve outcomes
+- Treatment advances improving survival
+
+REFERENCES:
+- American College of Chest Physicians (ACCP) guidelines
+- National Comprehensive Cancer Network (NCCN) guidelines
+- American Thoracic Society (ATS) guidelines
+- European Society of Medical Oncology (ESMO) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) cancer guidelines
+

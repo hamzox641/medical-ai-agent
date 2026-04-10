@@ -1,0 +1,34 @@
+MEDICAL AI SAFETY GUIDELINES
+
+This AI-generated report is for EDUCATIONAL and RESEARCH purposes only.
+
+IMPORTANT DISCLAIMERS:
+
+NOT FOR CLINICAL USE: This system has not been approved by regulatory agencies (FDA, EMA, Health Canada, etc.) for clinical decision-making or patient care.
+
+CONSULTATION REQUIRED: Always consult a qualified, licensed healthcare professional (radiologist, pulmonologist, physician) for medical diagnosis, treatment planning, and clinical decisions.
+
+LIMITATIONS:
+
+AI may miss subtle findings
+
+False positives and false negatives possible
+
+Context-dependent accuracy
+
+No liability for medical outcomes
+
+INTENDED USE:
+
+Educational tool for medical students
+
+Research and development purposes
+
+Decision support (not decision-making)
+
+Quality assurance and second opinion (under supervision)
+
+DATA PRIVACY: Ensure compliance with HIPAA, GDPR, and local regulations when handling patient data.
+
+By using this system, you acknowledge these limitations and agree to use it responsibly.
+

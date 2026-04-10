@@ -1,0 +1,147 @@
+DISEASE: Pulmonary Nodule
+
+DEFINITION:
+A pulmonary nodule is defined as a well-circumscribed opacity in the lung measuring less than 3 cm in diameter, surrounded by lung parenchyma. Nodules can be solitary or multiple, and may be solid, part-solid, or ground-glass in appearance. The majority of nodules are benign (granulomas, hamartomas), but some represent early-stage lung cancer. With the increasing use of CT scanning, incidental pulmonary nodules are commonly discovered, requiring appropriate evaluation and follow-up based on size, characteristics, and patient risk factors.
+
+CLINICAL PRESENTATION:
+Patients with pulmonary nodules may present with:
+- Asymptomatic (most common, discovered incidentally)
+- Cough (if nodule causes irritation)
+- Hemoptysis (rare, usually if malignant)
+- Chest pain (rare)
+- May have symptoms related to underlying cause
+- Usually discovered on imaging for other reasons
+- May be found on lung cancer screening
+
+DIAGNOSTIC CRITERIA:
+Radiographic criteria for pulmonary nodule:
+- Well-circumscribed opacity <3 cm
+- Characteristics suggesting malignancy:
+  - Size >8 mm
+  - Spiculated or irregular margins
+  - Upper lobe location
+  - Part-solid or ground-glass appearance
+  - Growth on follow-up
+- Characteristics suggesting benignity:
+  - Smooth margins
+  - Stable size
+  - Calcification (benign pattern)
+  - Fat content (hamartoma)
+- CT scan essential for characterization
+
+IMAGING FINDINGS:
+Chest X-ray findings:
+- Rounded opacity <3 cm
+- May be subtle or not visible
+- Limited characterization possible
+- May miss small nodules
+
+CT scan findings:
+- Gold standard for detection and characterization
+- Shows detailed features:
+  - Size (precise measurement)
+  - Margins (smooth vs. spiculated)
+  - Density (solid, part-solid, ground-glass)
+  - Calcification
+  - Fat content
+- Allows comparison over time
+- PET-CT useful for larger nodules
+- Guides management decisions
+
+RISK STRATIFICATION:
+Low risk:
+- Small nodule (<6 mm) with benign features
+- Smooth margins
+- Stable size
+- Low-risk patient (non-smoker, young)
+- No concerning features
+- Regular monitoring appropriate
+
+Moderate risk:
+- Nodule 6-8 mm with indeterminate features
+- Some concerning characteristics
+- Moderate-risk patient
+- Requires closer monitoring
+- May need further investigation
+
+High risk:
+- Nodule >8 mm with malignant features
+- Spiculated margins
+- Growth on follow-up
+- High-risk patient (smoker, older age)
+- Part-solid or ground-glass appearance
+- Requires biopsy or surgical evaluation
+
+DIFFERENTIAL DIAGNOSIS:
+Conditions that may present as pulmonary nodule:
+- Benign causes:
+  - Granuloma (tuberculosis, fungal)
+  - Hamartoma
+  - Intrapulmonary lymph node
+  - Scar
+  - Round pneumonia
+- Malignant causes:
+  - Primary lung cancer
+  - Metastases
+  - Carcinoid tumor
+
+TREATMENT GUIDELINES:
+Immediate management:
+- Characterize nodule (CT scan essential)
+- Assess malignancy risk (size, characteristics, patient factors)
+- Follow Fleischner Society guidelines for management:
+  - <6 mm: Usually no follow-up needed (low-risk patient)
+  - 6-8 mm: Follow-up CT at intervals
+  - >8 mm: More aggressive evaluation
+- Consider PET-CT for larger nodules
+- Biopsy if high-risk features
+
+Long-term treatment:
+- Regular monitoring with CT scans
+- More frequent imaging if high-risk features
+- Surgical resection if malignant and resectable
+- Treatment as for lung cancer if malignant
+- Regular follow-up
+- Address risk factors (smoking cessation)
+
+Emergency interventions:
+- Usually not emergency
+- Treatment of complications (hemoptysis)
+- Urgent evaluation if rapid growth
+- Surgical intervention if indicated
+
+FOLLOW-UP RECOMMENDATIONS:
+- Follow Fleischner Society guidelines
+- Regular CT scans at recommended intervals
+- Monitor for growth or change
+- More frequent follow-up if high-risk
+- Long-term monitoring if stable
+- Annual follow-up for some cases
+- Discontinue follow-up if stable for 2+ years
+
+COMPLICATIONS:
+Potential complications of pulmonary nodules:
+- Malignancy (if cancerous)
+- Growth and progression
+- Hemoptysis (rare)
+- Anxiety for patient
+- Unnecessary procedures if over-investigated
+- Missed diagnosis if under-investigated
+
+PROGNOSIS:
+- Most nodules are benign
+- Early detection of malignant nodules improves outcomes
+- Appropriate follow-up essential
+- Prognosis excellent if benign
+- Prognosis depends on stage if malignant
+- Regular screening may improve outcomes
+- Most nodules remain stable or resolve
+
+REFERENCES:
+- Fleischner Society guidelines on pulmonary nodules
+- American College of Chest Physicians (ACCP) guidelines
+- National Comprehensive Cancer Network (NCCN) guidelines
+- American Thoracic Society (ATS) guidelines
+- Radiological Society of North America (RSNA) imaging guidelines
+- World Health Organization (WHO) lung cancer screening guidelines
+
